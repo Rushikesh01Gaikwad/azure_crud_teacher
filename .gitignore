@@ -1,0 +1,20 @@
+# Build & IDE
+.vs/
+.vscode/
+*.user
+*.suo
+
+# .NET
+API/bin/
+API/obj/
+API/publish/
+
+# Angular / Node
+CRUD_UI_AZURE/node_modules/
+CRUD_UI_AZURE/dist/
+CRUD_UI_AZURE/.angular/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
